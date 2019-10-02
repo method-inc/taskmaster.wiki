@@ -1,4 +1,4 @@
 Welcome to the elixir wiki!
 
 
-1. [[meeting-notes]]
+1. [[Meeting notes|meeting-notes/index]]
