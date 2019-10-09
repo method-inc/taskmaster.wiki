@@ -5,6 +5,13 @@
 1. Taskmasters
 2. Peons
 
+### Projects
+
+1. A Project is a collection of Tasks
+2. Projects can have many users and Users can have many Projects.
+3. Taskmasters (and Peons?) can create new Projects.
+4. Users can invite other users to a Project.
+
 ### Tasks
 
 1. Taskmasters and Peons can create Tasks
@@ -24,3 +31,9 @@
     - DONE
 2. User can see a list of all Tasks in a Lane
 3. Moving a Task from one Lane to another updates its Status
+
+## 2.0 Features
+
+### Chat
+
+- Each Project (Task?) has its own persistent, real time chat?
