@@ -1,1 +1,2 @@
+- [[meeting-notes-2019-10-09]]
 - [[meeting-notes-2019-10-02]]
