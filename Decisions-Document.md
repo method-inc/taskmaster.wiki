@@ -23,3 +23,7 @@ What we decided to do and why
 
 - Decision: Approach it casually. Do just enough to get a feel for the Elixir Way.
 - Why: Testing is not the main focus of this exercise, and we don't feel the need to strive for anything close to 100% test coverage.
+
+## Deployment
+
+- Heroku
