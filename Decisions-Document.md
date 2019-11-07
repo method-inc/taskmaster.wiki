@@ -19,6 +19,11 @@ What we decided to do and why
 - Decision: Phoenix
 - Why: It is the Elixir web framework.
 
+### Data
+
+- [Ecto](https://elixirschool.com/en/lessons/ecto/basics/) as a data layer since its the standard
+- PostgreSQL
+
 ### Testing
 
 - Decision: Approach it casually. Do just enough to get a feel for the Elixir Way.
