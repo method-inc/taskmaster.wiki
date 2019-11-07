@@ -5,3 +5,4 @@ Welcome to the elixir wiki!
 1. [[Feature List]]
 2. [[Decisions Document]]
 3. [[Meeting notes]]
+4. [[Resources]]
