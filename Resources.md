@@ -5,12 +5,13 @@
 
 ## Frontend / Elm
 
-- [phoenix + elm](https://cultivatehq.com/posts/phoenix-elm-1/)
+Phoenix and Elm:
+- [cultivatehq/phoenix-elm](https://cultivatehq.com/posts/phoenix-elm-1/)
+- [codeloveandboards](http://codeloveandboards.com/blog/2017/02/02/phoenix-and-elm-a-real-use-case-pt-1/)
+- [@diamondgfx/setting-up-elm-with-phoenix](https://medium.com/@diamondgfx/setting-up-elm-with-phoenix-be3a9f55bac2)
 
 ## Deployment / Heroku
 
 - [elixircasts.io/deploying-elixir-with-heroku](https://elixircasts.io/deploying-elixir-with-heroku)
-
 - [elixirschool.com/blog/putting-a-plug-app-on-heroku](https://elixirschool.com/blog/putting-a-plug-app-on-heroku/)
-
 - [HashNuke/heroku-buildpack-elixir](https://github.com/HashNuke/heroku-buildpack-elixir)
