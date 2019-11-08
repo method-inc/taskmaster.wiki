@@ -3,13 +3,13 @@ Elixir has a lot of unique vocabulary and tools. Here's what some stuff is.
 <dl>
 
 <dt>Brunch</dt>
-<dd>Build tool, asset pipeline, etc for frontend stuff similar to Grunt/Gulp. Included by default with Phoenix. Includes Elm support via `elm-brunch` plugin. [brunch](https://brunch.io/docs/getting-started)</dd>
+<dd>Build tool, asset pipeline, etc for frontend stuff similar to Grunt/Gulp. Included by default with Phoenix. Includes Elm support via `elm-brunch` plugin. <a href="https://brunch.io/docs/getting-started">brunch</a></dd>
 
 <dt>Cowboy</dt>
 <dd>HTTP server</dd>
 
 <dt>Earmark</dt>
-<dd>Markdown parser that <strong>ExDoc</strong> uses to generate HTML from docs and moduledocs. <a href="https://github.com/pragdave/earmark">gh</a> #elixir</dd>
+<dd>Markdown parser that <strong>ExDoc</strong> uses to generate HTML from docs and moduledocs. <a href="https://github.com/pragdave/earmark">gh</a></dd>
 
 <dt>Ecto</dt>
 <dd>database wrapper / ORM</dd>
