@@ -9,14 +9,14 @@
 
 1. A Project is a collection of Tasks
 2. Projects can have many users and Users can have many Projects.
-3. Taskmasters (and Peons?) can create new Projects.
-4. Users can invite other users to a Project.
+3. Taskmasters can create new Projects.
+4. Taskmasters can invite other users to a Project.
 
 ### Tasks
 
-1. Taskmasters and Peons can create Tasks
-2. Taskmasters and Peons can assign Tasks to Taskmasters and Peons (more than one Peon at a time?)
-3. Taskmasters and Peons can assign a Status to a Task
+1. Taskmasters can create Tasks
+2. Taskmasters assign Tasks to Peons (more than one Peon at a time?)
+3. Taskmasters can assign a Status to a Task
 1. Status is one of:
     - TODO
     - IN PROGRESS
