@@ -3,8 +3,14 @@
 <dt>Cowboy</dt>
 <dd>HTTP server</dd>
 
+<dt>Earmark</dt>
+<dd>Markdown parser that **ExDoc** uses to generate HTML from docs and moduledocs. [gh](https://github.com/pragdave/earmark)</dd>
+
 <dt>Ecto</dt>
 <dd>database wrapper / ORM</dd>
+
+<dt>ExDoc</dt>
+<dd>ExDoc is an official Elixir project that produces HTML (HyperText Markup Language) and online documentation for Elixir projects. [elixirschool/documentation](https://elixirschool.com/en/lessons/basics/documentation/)</dd>
 
 <dt>Hex</dt>
 <dd>package manager</dd>
