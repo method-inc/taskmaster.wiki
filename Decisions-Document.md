@@ -17,7 +17,7 @@ What we decided to do and why
 
 ### Framework
 
-- Decision: Phoenix
+- Decision: [Phoenix](https://phoenixframework.org/)
 - Why: It is the Elixir web framework.
 
 ### Data
