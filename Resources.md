@@ -10,3 +10,7 @@
 ## Deployment / Heroku
 
 - [elixircasts.io/deploying-elixir-with-heroku](https://elixircasts.io/deploying-elixir-with-heroku)
+
+- [elixirschool.com/blog/putting-a-plug-app-on-heroku](https://elixirschool.com/blog/putting-a-plug-app-on-heroku/)
+
+- [HashNuke/heroku-buildpack-elixir](https://github.com/HashNuke/heroku-buildpack-elixir)
