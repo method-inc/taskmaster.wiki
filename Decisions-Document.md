@@ -4,13 +4,14 @@ What we decided to do and why
 
 ### Framework
 
-- Decision: ELM
+- Decision: [ELM](https://guide.elm-lang.org/)
 - Why: We fully embrace the Cult of Functional Programming
 
 ### CSS
 
 - Decision: No framework. Write it from scratch.
 - Why: We like writing CSS. Frameworks are a trade-off between quickly getting up off the ground at the cost of easy fine tuning of style. We opt for full flexibility from the beginning.
+- Also considered: a utility framework like [tailwind](https://tailwindcss.com/)
 
 ## Back End
 
