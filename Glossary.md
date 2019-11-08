@@ -1,3 +1,5 @@
+Elixir has a lot of unique vocabulary and tools. Here's what some stuff is.
+
 <dl>
 
 <dt>Cowboy</dt>
