@@ -12,14 +12,20 @@
     - serve HTML
     - serve ELM
 
-## Discussion
+## New Topics
+
+Play around with SimpleServer a little bit: serve some HTML and some ELM, so you can see how to do the "hard way," then burn it down and use Phoenix and learn how to use the framework to do that stuff.
 
 - Next steps
+    - [x] basic server deployment. **decision**: go ahead and get it up on heroku.
     - [ ]serve an HTML page
         - [ ]then serve an ELM page!!
-    - [x] basic server deployment. **decision**: go ahead and get it up on heroku.
 
 ## Future Topics
 
 ## Action Items
 
+- @chad
+    - [ ] serve some HTML: don't worry about any kind of styling. Keep it simple.
+    - [ ] serve some ELM
+- @chris
