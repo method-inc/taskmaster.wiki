@@ -17,5 +17,6 @@
 
 ## Action Items
 
+- [ ] serve some static assets
 - [ ] serve some ELM
 - [ ] install phoenix?
