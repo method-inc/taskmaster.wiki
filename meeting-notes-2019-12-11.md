@@ -5,12 +5,13 @@
 ## Previous Action Items
 
 - @chad
-    - [ ] serve some HTML: don't worry about any kind of styling. Keep it simple.
+    - [x] serve some HTML: don't worry about any kind of styling. Keep it simple.
     - [ ] serve some ELM
 
 ## Discussion
 
 - First Ever Live and In Person Taskmaster Meeting!! 🎉
+- how to serve static assets with Plug?
 
 ## Future Topics
 
