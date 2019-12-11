@@ -17,3 +17,5 @@
 
 ## Action Items
 
+- [ ] serve some ELM
+- [ ] install phoenix?
