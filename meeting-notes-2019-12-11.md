@@ -8,7 +8,9 @@
     - [ ] serve some HTML: don't worry about any kind of styling. Keep it simple.
     - [ ] serve some ELM
 
-## New Topics
+## Discussion
+
+- First Ever Live and In Person Taskmaster Meeting!! 🎉
 
 ## Future Topics
 
