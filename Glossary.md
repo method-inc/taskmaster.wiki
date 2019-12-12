@@ -3,7 +3,7 @@ Elixir has a lot of unique vocabulary and tools. Here's what some stuff is.
 <dl>
 
 <dt>Brunch</dt>
-<dd>Build tool, asset pipeline, etc for frontend stuff similar to Grunt/Gulp. Included by default with Phoenix. Includes Elm support via `elm-brunch` plugin. <a href="https://brunch.io/docs/getting-started">brunch</a></dd>
+<dd>Build tool, asset pipeline, etc for frontend stuff similar to Grunt/Gulp. Included by default with Phoenix. Includes Elm support via `elm-brunch` plugin. **Update**: as of v1.4 phoenix has moved from Brunch to Webpack.
 
 <dt>Cowboy</dt>
 <dd>HTTP server for elixir. Uses Plug.</dd>
