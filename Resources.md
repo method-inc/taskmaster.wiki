@@ -6,9 +6,11 @@
 ## Frontend / Elm
 
 Phoenix and Elm:
-- [cultivatehq/phoenix-elm](https://cultivatehq.com/posts/phoenix-elm-1/)
-- [codeloveandboards](http://codeloveandboards.com/blog/2017/02/02/phoenix-and-elm-a-real-use-case-pt-1/)
-- [@diamondgfx/setting-up-elm-with-phoenix](https://medium.com/@diamondgfx/setting-up-elm-with-phoenix-be3a9f55bac2)
+- https://paulfioravanti.com/blog/2018/07/26/connecting-elm-to-phoenix-1-4-with-webpack/
+- outdated guides from pre Phoenix v1.4 (uses Brunch and not Webpack; different folder structure)
+    - [cultivatehq/phoenix-elm](https://cultivatehq.com/posts/phoenix-elm-1/)
+    - [codeloveandboards](http://codeloveandboards.com/blog/2017/02/02/phoenix-and-elm-a-real-use-case-pt-1/)
+    - [@diamondgfx/setting-up-elm-with-phoenix](https://medium.com/@diamondgfx/setting-up-elm-with-phoenix-be3a9f55bac2)
 
 ## Deployment / Heroku
 
